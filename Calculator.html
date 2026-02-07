@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title><title>Calculator</title>
+  <title>Calculator</title>
   <style>
     body{
       font-family: Arial, sans-serif;
@@ -14,7 +14,8 @@
     }
 
     .calculator{
-      width:260px;
+      width: 90%;       /* Takes up 90% of the viewport width */
+      max-width: 260px;
       background:black;
       border-radius:8px;
       padding:15px;
@@ -94,8 +95,13 @@
     let result = '';
 
     const screen = document.querySelector('.screen');
-
+    
     function pressNumber(num) {
+      // Prevent multiple decimals in a number
+      if (num === '.' && ((operator === '' && firstNumber.includes('.')) || (operator !== '' && secondNumber.includes('.')))) {
+        return;
+      }
+    
       if (operator === '') {
         firstNumber += num;
         screen.textContent = firstNumber;
@@ -111,16 +117,18 @@
     }
 
     function calculate() {
-      let a = parseFloat(firstNumber);
-      let b = parseFloat(secondNumber);
 
-      switch(operator) {
-        case '+': result = a + b; break;
-        case '-': result = a - b; break;
-        case '*': result = a * b; break;
-        case '%': result = a / 100; break;
-        case '/': result = b !== 0 ? a / b : 'Error'; break;
-      }
+      let firstValue = parseFloat(firstNumber);
+      let secondValue = parseFloat(secondNumber);
+
+    switch(operator) {
+      case '+': result = firstValue + secondValue; break;
+      case '-': result = firstValue - secondValue; break;
+      case '*': result = firstValue * secondValue; break;
+      // Percent converts firstNumber to its decimal equivalent
+      case '%': result = firstValue / 100; break;
+      case '/': result = secondValue !== 0 ? firstValue / secondValue : 'Error'; break;
+    }
 
       screen.textContent = result;
       firstNumber = String(result);
@@ -145,6 +153,7 @@
         screen.textContent = secondNumber || '0';
       }
     }
+    
   </script>
 </body>
 </html>
