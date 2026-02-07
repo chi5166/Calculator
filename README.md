@@ -1,17 +1,42 @@
 # Calculator
 
-A simple calculator web application demonstrating clean JavaScript logic, DOM manipulation, and basic front-end structure.
+A browser-based calculator built with vanilla HTML, CSS, and JavaScript, inspired by the iOS calculator interface.
 
-## Tech Stack
+## Overview
+This project implements a functional four-operation calculator that supports basic arithmetic, input editing, and stateful calculations. It focuses on clear UI behavior, predictable state management, and direct DOM interaction without the use of external libraries or frameworks.
 
-* HTML
-* CSS
-* JavaScript
+## Features
+- Basic arithmetic operations (+, −, ×, ÷)
+- Decimal number support
+- Clear all and single-character delete functionality
+- Percentage input
+- Responsive button layout using CSS Grid
+- iOS-inspired visual design
 
-## Usage
+## Technical Details
+- Application state managed using separate variables for operands and operator
+- Button interactions handled through event-driven JavaScript functions
+- Calculator display updated dynamically via DOM manipulation
+- Input validation included for division by zero
 
-Open `index.html` in a browser.
+## Getting Started
+1. Clone or download the repository  
+2. Open the HTML file in a modern web browser  
+3. Use the on-screen buttons to perform calculations
 
-## Author
+## Technologies
+- HTML
+- CSS
+- JavaScript (Vanilla)
 
-Chi Ondo
+## Learning Objectives
+- Practice managing application state in JavaScript
+- Implement conditional logic and control flow
+- Handle user input and UI updates through DOM manipulation
+- Build a clean, responsive layout using CSS Grid
+
+## Future Improvements
+- Add keyboard input support
+- Improve percentage calculation behavior
+- Refactor logic into reusable functions or modules
+- Enhance accessibility and ARIA support
