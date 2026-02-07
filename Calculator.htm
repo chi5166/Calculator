@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Home Work 3 (Calculator)</title>
+  <title><title>Calculator</title>
   <style>
     body{
       font-family: Arial, sans-serif;
@@ -50,7 +50,6 @@
     }
 
     /* Inspired by iOS Calculator */
-    /* color scheme website linked in hoome work 1.htm */
     button.equal{ background:#ff9500; color:black; grid-column: span 2; font-size:1.2rem; }
     button.clear{ background:#a6a6a6; color:black; }
     button.percent{ background:#a6a6a6; color:black; }
@@ -63,7 +62,7 @@
     <div class="buttons">
       <button class="clear" onclick="clearAll()">AC</button>
       <button class="clear" onclick="deleteOne()">C</button>
-      <button class="percent" onclick="pressNumber('%')">%</button>
+      <button class="percent" onclick="setOperator('%')">%</button>
       <button class="operator" onclick="setOperator('/')">/</button>
 
       <button onclick="pressNumber('7')">7</button>
@@ -88,6 +87,7 @@
   </div>
 
   <script>
+    // Tracks calculator state: first operand, second operand, and current operator
     let firstNumber = '';
     let secondNumber = '';
     let operator = '';
@@ -106,7 +106,7 @@
     }
 
     function setOperator(op) {
-      if (firstNumber === '') return;
+      if (firstNumber === '' || operator !== '') return;
       operator = op;
     }
 
@@ -118,6 +118,7 @@
         case '+': result = a + b; break;
         case '-': result = a - b; break;
         case '*': result = a * b; break;
+        case '%': result = a / 100; break;
         case '/': result = b !== 0 ? a / b : 'Error'; break;
       }
 
