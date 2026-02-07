@@ -14,4 +14,4 @@ Open `index.html` in a browser.
 
 ## Author
 
-Chi Ukaegbu Ondo
+Chi Ondo
