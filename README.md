@@ -1,9 +1,9 @@
 # Calculator
 
-A browser-based calculator built with vanilla `HTML`, `CSS`, and `JavaScript`, inspired by the [iOS calculator interface](https://support.apple.com/en-us/HT201304).
+A browser-based calculator built with vanilla `HTML`, `CSS`, and `JavaScript`, **inspired by the design of the iOS calculator** ([Apple Support](https://support.apple.com/en-us/105121)).
 
 ## Overview
-This project implements a functional four-operation calculator that supports basic arithmetic, input editing, and stateful calculations. It focuses on clear UI behavior, predictable state management, and direct DOM interaction without the use of external libraries or frameworks.
+This project implements a functional four-operation calculator that supports basic arithmetic, input editing, and stateful calculations. It focuses on clear UI behavior, predictable state management, and direct DOM interaction without using any external libraries or frameworks.
 
 ## Features
 - Basic arithmetic operations (`+`, `-`, `*`, `/`)
